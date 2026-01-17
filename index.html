@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Task Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="add-task-section">
+        <div class="add-task-banner">Add New Task</div>
+        <form id="task-form" class="add-task-form">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="title">Task Name:</label>
+                    <input type="text" id="title" placeholder="Task Name" required>
+                </div>
+                <div class="form-group">
+                    <label for="description">Task Description:</label>
+                    <input type="text" id="description" placeholder="Add tests He..">
+                </div>
+                <button type="submit" class="add-task-btn">Add Task</button>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="assignee">Assign To:</label>
+                    <select id="assignee">
+                        <option value="">Select Assignee</option>
+                        <option value="Sarah">Sarah</option>
+                        <option value="Alex">Alex</option>
+                        <option value="Alice">Alice</option>
+                        <option value="Bob">Bob</option>
+                        <option value="Charlie">Charlie</option>
+                    </select>
+                </div>
+                <div class="form-group date-picker-group">
+                    <label for="due">Pick a Date:</label>
+                    <div class="date-picker-wrapper">
+                        <span class="calendar-icon">📅</span>
+                        <input type="date" id="due">
+                    </div>
+                </div>
+                <select id="day" required class="day-select">
+                    <option value="">Select Day</option>
+                    <option value="Monday">Monday</option>
+                    <option value="Tuesday">Tuesday</option>
+                    <option value="Wednesday">Wednesday</option>
+                    <option value="Thursday">Thursday</option>
+                    <option value="Friday">Friday</option>
+                    <option value="Saturday">Saturday</option>
+                    <option value="Sunday">Sunday</option>
+                </select>
+            </div>
+        </form>
+    </div>
+
+    <div class="weekly-schedule-section">
+        <div class="schedule-header">
+            <span class="schedule-title">★ Weekly Schedule ★</span>
+        </div>
+        <div class="board-container">
+            <div class="day-column monday-col" data-day="Monday">
+                <div class="day-label">Monday</div>
+                <div class="tasks"></div>
+            </div>
+            <div class="day-column tuesday-col" data-day="Tuesday">
+                <div class="day-label">Tuesday</div>
+                <div class="tasks"></div>
+            </div>
+            <div class="day-column wednesday-col" data-day="Wednesday">
+                <div class="day-label">Wednesday</div>
+                <div class="tasks"></div>
+            </div>
+            <div class="day-column thursday-col" data-day="Thursday">
+                <div class="day-label">Thursday</div>
+                <div class="tasks"></div>
+            </div>
+            <div class="day-column friday-col" data-day="Friday">
+                <div class="day-label">Friday</div>
+                <div class="tasks"></div>
+            </div>
+            <div class="day-column saturday-col" data-day="Saturday">
+                <div class="day-label">Saturday</div>
+                <div class="tasks"></div>
+            </div>
+            <div class="day-column sunday-col" data-day="Sunday">
+                <div class="day-label">Sunday</div>
+                <div class="tasks"></div>
+            </div>
+        </div>
+        <div class="legend-row">
+            <div class="legend-item">
+                <span class="legend-icon complete">✓</span>
+                <span>Mark Complete</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-icon edit">✏️</span>
+                <span>Edit Task</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-icon delete">🗑️</span>
+                <span>Delete Task</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
